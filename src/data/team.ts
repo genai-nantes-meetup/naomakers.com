@@ -52,9 +52,9 @@ export const members: Record<string, Member> = {
   samuelBerthe: {
     slug: 'samuel-berthe',
     name: 'Samuel Berthe',
-    role: 'Vice-président',
+    role: 'Secrétaire',
     orgaBio:
-      'Épaule la présidence et coordonne les projets : hackathons, meetups, conférence.',
+      "Tient les comptes rendus et la correspondance de l'association, et coordonne les projets : hackathons, meetups, conférence.",
     bio: 'Open-source developer',
     url: 'https://www.linkedin.com/in/samuelberthe',
     photo: samuelBerthe,
@@ -62,9 +62,9 @@ export const members: Record<string, Member> = {
   florencePoyvre: {
     slug: 'florence-poyvre',
     name: 'Florence Poyvre',
-    role: 'Membre du bureau',
+    role: 'Vice-présidente',
     orgaBio:
-      'Contribue à la vie associative et à la coordination interne du bureau.',
+      'Épaule la présidence et contribue à la vie associative et à la coordination interne du bureau.',
     bio: 'Associée @ Fly the Nest',
     url: 'https://www.linkedin.com/in/florence-poyvre-b83063111',
     photo: florencePoyvre,

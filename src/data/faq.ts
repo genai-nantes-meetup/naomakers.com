@@ -34,7 +34,7 @@ export const faq: FaqEntry[] = [
   {
     question: 'Qui compose le bureau de Naomakers ?',
     answer:
-      "Le bureau de Naomakers réunit Maxime Pitussi (président), Samuel Berthe (vice-président), Jaafar Steiblen-Raji (trésorier) et Florence Poyvre (membre du bureau). Tous sont bénévoles et issus de l'écosystème tech nantais.",
+      "Le bureau de Naomakers réunit Maxime Pitussi (président), Florence Poyvre (vice-présidente), Jaafar Steiblen-Raji (trésorier) et Samuel Berthe (secrétaire). Tous sont bénévoles et issus de l'écosystème tech nantais.",
   },
   {
     question: 'Naomakers est-elle une association loi 1901 ?',
