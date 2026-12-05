@@ -75,7 +75,7 @@ export const projects: Project[] = [
     eventType: 'EducationEvent',
     stats: [
       { label: 'Projets par édition', value: 14 },
-      { label: 'Participants', value: 100 },
+      { label: 'Participants par édition', value: 100 },
       { label: 'Depuis', value: 2018 },
     ],
     teamMembers: [
@@ -87,6 +87,7 @@ export const projects: Project[] = [
       members.claraGarnier,
       members.anaPascaud,
       members.gregoryThibord,
+      members.remiWetteren,
     ],
   },
   {
@@ -104,7 +105,7 @@ export const projects: Project[] = [
       { label: 'NPS', value: 88 },
       { label: 'Édition', value: '3ᵉ en 2026' },
       { label: 'Projets par édition', value: 14 },
-      { label: 'Participants', value: 100 },
+      { label: 'Participants par édition', value: 100 },
     ],
     teamMembers: [
       members.maximePitussi,
@@ -112,6 +113,7 @@ export const projects: Project[] = [
       members.simonTimssale,
       members.florencePoyvre,
       members.jaafarSteiblenRaji,
+      members.remiWetteren,
     ],
   },
   {
@@ -151,8 +153,8 @@ export const projects: Project[] = [
       "Illustration futuriste d'un immense bâtiment en forme de tête d'éléphant dominant la skyline de Nantes au crépuscule.",
     eventType: 'EducationEvent',
     stats: [
-      { label: 'Participants', value: 400 },
-      { label: 'Speakers', value: 20 },
+      { label: 'Participants', value: 450 },
+      { label: 'Speakers', value: 25 },
     ],
     teamMembers: [
       members.maximePitussi,
