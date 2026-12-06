@@ -54,6 +54,5 @@ only ships in production builds — `astro dev` and PR/CI builds emit nothing.
 
 Production is hosted on **Vercel** (Git integration builds each push).
 `.github/workflows/build-and-test.yml` runs lint, typecheck, build and link
-checking on every push and pull request, and `.github/workflows/daily-redeploy.yml`
-triggers a daily Vercel rebuild via the `VERCEL_DEPLOY` deploy-hook secret.
+checking on every push and pull request.
 Dependabot plus `auto-merge.yml` keep dependencies current.
