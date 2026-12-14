@@ -37,7 +37,7 @@ export const association = {
     url: 'https://genai-france.com/',
   },
   statutesUrl:
-    'https://drive.google.com/file/d/1KPyfjHpl8Vhnoe0ObqCeUw-SXbPh5rKe/view',
+    'https://drive.google.com/file/d/10uFJEA_d76slZBwlkcAOctBoow3vDW3M/view',
   pappersUrl: 'https://www.pappers.fr/entreprise/naomakers-901264374',
   dataGouvUrl: 'https://annuaire-entreprises.data.gouv.fr/entreprise/901264374',
 };
