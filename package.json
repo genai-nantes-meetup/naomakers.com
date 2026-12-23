@@ -6,7 +6,7 @@
   "description": "Showcase website for the Naomakers non-profit association and its projects",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/copy-assets.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "typecheck": "astro check",
@@ -14,14 +14,16 @@
     "format": "prettier --write ."
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/sitemap": "^3.7.6",
     "@fontsource/space-grotesk": "^5.3.0",
     "@fontsource/space-mono": "^5.3.0",
-    "astro": "^7.4.13",
+    "astro": "^7.5.3",
     "sharp": "^0.35.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "cf": "^1.4.0",
     "prettier": "^3.4.2",
     "prettier-plugin-astro": "^0.14.1",
     "typescript": "^6.0.3"

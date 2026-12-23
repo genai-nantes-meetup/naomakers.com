@@ -5,9 +5,9 @@ const currentPath = Astro.url.pathname;
 <div class="topbar">
   <a href="/" class="wordmark">Naomakers</a>
   <nav class="nav mono" aria-label="Sections de la page">
-    <a href="/#projets" class:active={currentPath === '/'}>Projets</a>
-    <a href="/team" class:active={currentPath === '/team'}>Team</a>
-    <a href="/#faq" class:active={currentPath === '/'}>FAQ</a>
+    <a href="/#projets" class:list={{ active: currentPath === '/' }}>Projets</a>
+    <a href="/team" class:list={{ active: currentPath === '/team' }}>Team</a>
+    <a href="/#faq" class:list={{ active: currentPath === '/' }}>FAQ</a>
   </nav>
 </div>
 

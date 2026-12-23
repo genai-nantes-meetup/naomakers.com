@@ -5,7 +5,7 @@ promotes the digital sector in Nantes and supports the people and players of the
 tech ecosystem, through hackathons, meetups and conferences.
 
 Built with [Astro](https://astro.build) as a fully static site and deployed on
-Vercel.
+Cloudflare Workers.
 
 ## Projects listed
 
@@ -32,9 +32,9 @@ only ships in production builds — `astro dev` and PR/CI builds emit nothing.
 
 - **Token**: `PUBLIC_POSTHOG_KEY` env var (see `.env.example`), declared as
   an optional client schema entry in `astro.config.mjs` so a token-less
-  build (GitHub Actions has no Vercel environment variables) still passes.
-  Set the real value in Vercel → Project Settings → Environment Variables,
-  **Production** scope only.
+  build (GitHub Actions has no Cloudflare build variables) still passes.
+  Set the real value as a **build** variable in Cloudflare → Workers →
+  `naomakers-com` → Settings → Build, for production builds only.
 - **Config**: `autocapture: true`, `persistence: 'cookie'`,
   `api_host`/`ui_host` both set to the proxy. Super properties registered
   at init: `site: 'naomakers.com'`, `environment: 'production'`.
@@ -52,7 +52,9 @@ only ships in production builds — `astro dev` and PR/CI builds emit nothing.
 
 ## Deployment
 
-Production is hosted on **Vercel** (Git integration builds each push).
+Production is hosted on **Cloudflare Workers** (Workers Builds deploys each push
+with `npx wrangler deploy`). `cloudflare.config.ts` declares the Worker, and
+`scripts/copy-assets.mjs` copies the adapter output into `dist/`.
 `.github/workflows/build-and-test.yml` runs lint, typecheck, build and link
 checking on every push and pull request.
 Dependabot plus `auto-merge.yml` keep dependencies current.
